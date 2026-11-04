@@ -155,3 +155,8 @@ Sans and saved with a `_preview` suffix. Outputs go to `figures/`.
   year      = {2027}
 }
 ```
+
+## License
+
+The code is released under the MIT License (`LICENSE`). The datasets keep their own licenses and terms of use; see
+their sources in [Data](#data).
